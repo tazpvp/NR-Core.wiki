@@ -1,0 +1,1 @@
+<i align="center">Copyright &copy; Ntdi.World 2022</i>
