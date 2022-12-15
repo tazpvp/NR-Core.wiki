@@ -71,6 +71,8 @@ Just like any function, you cans tring them all together, e.g. `ItemBuilder.of(M
 
 `unbreakable()` Set if the `ItemStack` can break or not.
 
+`durability()` Set the durability of an `ItemStack`.
+
 `build()` Convert `ItemBuilder` to `ItemStack`.
 
 ## LeatherBuilder
