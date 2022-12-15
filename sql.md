@@ -1,0 +1,1 @@
+Read the stupid [SQL Helper](https://github.com/tazpvp/NR-Core/blob/master/src/main/java/world/ntdi/nrcore/utils/sql/SQLHelper.java)! It's well documented enough.

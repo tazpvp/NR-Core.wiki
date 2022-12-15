@@ -40,7 +40,7 @@ What does each value relate to you may ask, well here's the answer.
 
 `"hello"` is the command's name e.g. `/hello` .
 
-`"sayhi"` is the permission used, this will automatically add the perfix permission to it. e.g. `nrcore.sayhi`, *Remeber this can be changed in the [config](TODO)*.
+`"sayhi"` is the permission used, this will automatically add the perfix permission to it. e.g. `nrcore.sayhi`, *Remeber this can be changed in the [config](https://github.com/tazpvp/NR-Core/wiki/Config)*.
 
 `"hi"` is the command alias, this will tell the server to relate `/hi` to `/hello`
 
