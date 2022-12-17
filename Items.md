@@ -4,7 +4,7 @@ NR-Core contains a few useful Utils for serializing items and getting the Item R
 ## Usages
 
 ### Item Serializer
-Ever want to make your item into a base64 string and take away all its ability to be cool? Now you can with NR-Core!
+Ever want to turn your item into a Base64 string and take away all its ability to be cool? Now you can with NR-Core!
 
 #### Item Seralization
 There are two simple methods you can call.
@@ -99,7 +99,6 @@ More information on [PotionData can be found here](https://hub.spigotmc.org/java
 
 <br />
 
-And that's it for the Item Utils! Enjoy :)
 
 ## Skull Builder
 Everyone's favorite, yet sometimes stupidly hard to do. NR-Core's Skull builder is super easy to use.
@@ -112,3 +111,5 @@ public void doTheDo(Player p){
 ```
 
 And just like that you are able to create a skull of the given player's head! `setHeadTexture();` takes a player, offlineplayer, uuid, or texture string if you're crazZzy.
+
+And that's it for the ItemUtils! Enjoy :)
