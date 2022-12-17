@@ -49,6 +49,10 @@ help:
 world-guard:
   block-state-change: true
 
+messaging:
+  sent: "&3To &b%player% &f%msg%"
+  from: "&3From &b%player% &f%msg%"
+
 # SQL DB ONLY USE FOR DEVELOPERS USING API
 sql:
   # Enable usage of a sql Database
@@ -85,6 +89,8 @@ Most of these values should be self explanatory, but we will go over them anyway
   * [BlockFormEvent](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/block/BlockFormEvent.html)
   * [BlockIgniteEvent](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/block/BlockIgniteEvent.html)
   * [BlockFromToEvent](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/block/BlockFromToEvent.html)
+
+`messaging` This config is for the /dm and /re commands! You can configure these for what the player uses.
 
 `sql` Our library supports the use of PostgreSQL, feel free to use a different api for databases, this is just because the developer's of NR-Core prefer to use Postgresql over others like MariaDB. By default **sql is not enabled**
 

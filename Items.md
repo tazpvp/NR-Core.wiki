@@ -100,3 +100,15 @@ More information on [PotionData can be found here](https://hub.spigotmc.org/java
 <br />
 
 And that's it for the Item Utils! Enjoy :)
+
+## Skull Builder
+Everyone's favorite, yet sometimes stupidly hard to do. NR-Core's Skull builder is super easy to use.
+
+*coolLeatherClass.java*
+```java
+public void doTheDo(Player p){
+    ItemStack skull = SkullBuilder.of(1, "Someone's Skull").setHeadTexture(p).build();
+}
+```
+
+And just like that you are able to create a skull of the given player's head! `setHeadTexture();` takes a player, offlineplayer, uuid, or texture string if you're crazZzy.

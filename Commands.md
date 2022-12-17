@@ -5,7 +5,7 @@ NR-Core's command framework is one of it's most impactful features, you **never*
 Using the command framework is simple and very straight forward.
 
 ## Usage
-In order tos tart using NR-Core's command framework, you first need to make a new class for said command.
+In order to start using NR-Core's command framework, you first need to make a new class for said command.
 
 *HelloCommand.java*
 ```java
